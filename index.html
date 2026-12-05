@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>14 December — Kajal Ke Liye</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F3ECE1;
+      --bg-deep: #E8DEC9;
+      --paper: #FBF8F2;
+      --paper-edge: #E5D9C3;
+      --wine: #6E2331;
+      --wine-dark: #4E1621;
+      --wine-soft: rgba(110, 35, 49, 0.08);
+      --gold: #A9844F;
+      --gold-soft: rgba(169, 132, 79, 0.22);
+      --ink: #2C221E;
+      --ink-muted: #6C5D55;
+      --shadow: 0 18px 50px rgba(62, 41, 31, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      height: 100%;
+      width: 100%;
+      background: radial-gradient(circle at 20% 15%, #FAF5EC 0%, var(--bg) 55%, var(--bg-deep) 100%);
+      color: var(--ink);
+      font-family: 'Lora', Georgia, serif;
+      overflow: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle paper grain */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.25;
+      background-image: radial-gradient(rgba(110, 82, 60, 0.14) 0.7px, transparent 0.7px);
+      background-size: 18px 18px;
+      z-index: 0;
+    }
+
+    /* Ambient floating particles layer */
+    #particles {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 40;
+    }
+
+    .screen {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 10;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+
+    .screen.active {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    /* ===================== SCREEN 1: PASSCODE ===================== */
+    .lock-card {
+      width: 100%;
+      max-width: 370px;
+      background: var(--paper);
+      border: 1px solid var(--paper-edge);
+      border-radius: 22px;
+      padding: 34px 26px 28px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+
+    .lock-card::after {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(169, 132, 79, 0.22);
+      border-radius: 16px;
+      pointer-events: none;
+    }
+
+    .lock-tag {
+      font-family: 'Caveat', cursive;
+      font-size: 1.25rem;
+      color: var(--wine);
+      margin-bottom: 6px;
+    }
+
+    .lock-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: 0.01em;
+    }
+
+    .lock-sub {
+      font-size: 0.86
